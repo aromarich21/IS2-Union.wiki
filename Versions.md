@@ -1,3 +1,5 @@
+## application:
+* 0.4 beta - added on github;
 ## filejob-service:
 * 0.4.7 - release ds structure: added:clientdatajob,clientdata,units. edited: curelements controller:routes:GET,POST;
 * 0.4.6 - new datasource structure, added: clientdata controller:routes: GET, DELETE;
